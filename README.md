@@ -82,6 +82,6 @@ The project provided practical experience in data preprocessing, feature scaling
 - `model_comparison_results.csv` – Model evaluation results.
 
 ### 👨‍💻 Author
-**Your Name**
+PRATHIKA S
 
 AI & Machine Learning Project – Task 2.
